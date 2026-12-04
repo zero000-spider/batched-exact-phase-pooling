@@ -1,8 +1,7 @@
 # Data sources and reconstruction
 
-Download data from the providers below and follow their applicable terms. This
-repository distributes experiment code, checksums and prediction results, rather
-than provider archives, images or reconstructed training/test inputs.
+Download the datasets from the provider links below under their applicable terms.
+This repository contains code, checksums, prediction results and reconstruction instructions.
 
 | Source | Provider page | Archive used by the entrypoint |
 | --- | --- | --- |
@@ -69,5 +68,4 @@ before running experiments. Original compressed-file hashes are retained for
 interpreting historical experiment metadata; byte differences in NPZ compression
 are accepted only when every array matches.
 
-No blanket data-redistribution license is asserted by this repository. Dataset
-rights remain with the providers; code-license files do not change those terms.
+Dataset rights remain with their providers. The code license applies to the software.

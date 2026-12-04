@@ -1,50 +1,22 @@
 # Reproduction checks
 
-Validated on 2026-11-23 using an independent copy of this candidate, 64-bit Windows
-and Python 3.12.14. The 24 pinned dependency wheels were installed into a new
-virtual environment with SHA256 enforcement; `pip check` passed.
+Run the checks from the repository root after installing the reference environment described in README.md.
 
-| Check | Result |
+| Command | Check |
 | --- | --- |
-| Original-split preprocessing | All arrays in eight inputs matched the recorded shape, dtype and value hashes |
-| Grouped-resplit preprocessing | All arrays in forty inputs matched the recorded hashes |
-| Numerical reference checks | 791 responses and 181,591 threshold queries passed; no finite-K discrepancies |
-| Short-edge conditioning checks | 420 responses and 190,890 queries passed the `2e-7` tolerance |
-| EI refit, Fish/32, seed 23, 9,996 features | Selected parameters, validation counts and all 1,575 predictions matched the stored reference |
-| Controlled MultiRocket refit, Fish/32, seed 23 | Selected parameters and all 1,575 predictions matched the stored reference |
-| Controlled EI refit, Fish/32, seed 23 | Selected parameters and all 1,575 predictions matched the stored reference |
-| Primary statistics | `primary_tests.csv`, `paired_effects.csv`, `summary.csv` and `budget_effects.csv` were byte-identical after recomputation from stored predictions |
-| Manuscript figures | Five PNG/PDF pairs rendered from the frozen CSVs; source hashes recorded |
-| Figure provenance | All 18 archived PNGs pixel-identical and all 18 PDF drawing streams identical after redraw; five manuscript PNGs and all 25 Word embedded images matched |
-| Third-party provenance | All 18 indexed upstream Python files matched their pinned source hashes; the adapter contained only the documented changes and dated notice |
-| MultiRocket adapter | Source edits checked; 2,956,800 feature values, fitted parameters, ridge scores and predictions matched in four synthetic fixture configurations |
-| ASCII-path review | All repository paths use ASCII; 947 stored numerical/figure artifacts remained byte-identical after migration |
-| ETH-80 analysis | Paired statistics, summary and per-run CSVs remained byte-identical after the analysis-script cleanup |
-| Input safeguards | Corrupted input arrays and an unrecognized archive were rejected |
-| Package contents | No provider archives, processed provider signals, virtual environments or runtime caches |
-| Code readability | Nine functions use descriptive variable names and algorithm-specific comments; AST comparison verifies identical calculations and control flow after name normalization |
+| `reproduce.py verify` | File hashes and computational source fingerprints |
+| `verify_saved_results.py` | Metrics recomputed from saved results |
+| `reproduce.py numerical` | Direct and high-precision pooling references, flat edges, ties and short-edge conditioning |
+| `reproduce.py adapter` | MultiRocket source changes, fitted parameters, features and ridge predictions |
+| `reproduce.py core --case fish_32 --seed 23 --budget 9996` | Threshold fitting, scaling, classifier selection and prediction reproduction |
+| `reproduce.py statistics` | Bootstrap, sign-flip and Holm calculations from saved predictions |
+| `redraw_all_figures.py --check` | Archived figure pixel comparisons |
+| `plot_manuscript.py` | Five high-resolution manuscript figures |
 
-The classifier checks above are three fresh representative refits. The statistical
-check reanalyzes the stored 224-configuration comparison; it does not retrain those
-configurations. Other experiment commands are available in the README.
+Commands after `reproduce.py` use the Python invocation shown in README.md. Full model refits are performed by the experiment entry points; the saved-result checker reads stored predictions.
 
-The adapter check loads the pinned upstream source unchanged. Its unused logistic
-import is supplied by a sentinel that raises if invoked; its old ridge API call
-uses a shim accepting `normalize=False` in the current scikit-learn environment.
-The feature and prediction comparisons cover 32/64-point inputs at 9,408/49,728
-features. This is a compatibility check in the reference environment; the full
-method and results are recorded in `verification/adapter_equivalence.json`.
+The numerical records contain 791 response cases with 181,591 queries and a separate 420-case short-edge test with 190,890 queries. The stated absolute tolerance is `2e-7`. Native-shape records include Zernike feature and prediction comparisons, 700 nearest-neighbor predictions from the stored Shape Context distance matrix, and 24 independently recomputed pair distances.
 
-The portability review uses ASCII output directories and a noninteractive plotting
-backend. Adapter-audit JIT caches are isolated from experiment caches so the README
-commands can be run consecutively. Historical source fingerprints and the path
-mapping are retained in `PATH_MIGRATION.json`; stored predictions and result
-tables are preserved.
+The original core reference environment used Python 3.12.14 on 64-bit Windows. Verification used Python 3.12.16 with the same pinned package versions. Native-shape verification used Python 3.14.3. Package versions, comparison scope and numerical errors are recorded in `verification/Prepublication_Verification_20261202.json` and the other files under `verification/`.
 
-The per-file figure audit is summarized in `FIGURE_PROVENANCE.md` and recorded in
-`verification/figure_provenance.json`. Archived figures are regenerated by
-`redraw_all_figures.py`; manuscript figures are regenerated by `plot_results.py`.
-
-The automatic Fish download returned HTTP 401 in the validation network. The
-manual archive-import route in `DATA_SOURCES.md` was tested with the official
-archive's recorded SHA256, followed by input reconstruction and classifier refits.
+See [DATA_SOURCES.md](DATA_SOURCES.md) for the local-archive import route and input-array checks.

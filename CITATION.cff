@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and identify the release or commit used."
+type: software
+title: "Batched exact phase-averaged pooling for random-convolution features of sparse image contours"
+authors:
+  - family-names: "Fu"
+    given-names: "Xizheng"
+repository-code: "https://github.com/zero000-spider/batched-exact-phase-pooling"
+url: "https://github.com/zero000-spider/batched-exact-phase-pooling"
+license: GPL-3.0-only
