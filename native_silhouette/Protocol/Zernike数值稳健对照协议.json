@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "status": "post-hoc numerical diagnostic; primary 25D results retained",
+  "reason": "Z00=1/pi exactly; centered Z11=0 exactly. StandardScaler amplifies floating-point Z11 residuals.",
+  "removed_indices": [
+    0,
+    1
+  ],
+  "removed_orders": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "feature_dim": 23,
+  "observed_training_std": [
+    2.1001935010385465e-14,
+    1.7954836015231704e-15
+  ],
+  "scaler_scale": [
+    1.0,
+    1.7954836015231704e-15
+  ],
+  "choice_basis": "analytic moments and training values only; not selected by test accuracy",
+  "primary_result_sha256": "557377bb6b7fe0284d580bec2adf55ed6f3c699c36a9d4333385738240ee3e8e"
+}

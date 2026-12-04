@@ -1,0 +1,139 @@
+{
+  "files": [
+    {
+      "file": "DATA_SOURCES.md",
+      "sha256": "0e884dd91f0cb02fea6994bddce27b0f1e89222859df76829fa0a2cb7e0444da",
+      "bytes": 4432
+    },
+    {
+      "file": "PORTABILITY_CHANGES.json",
+      "sha256": "9a441175d4b5fd7c8d6425395dad3a593c897cb1f80e395b27e83f51e9ee52d1",
+      "bytes": 1426
+    },
+    {
+      "file": "Protocol/environment.json",
+      "sha256": "62396bd16e5055154f9ee9bd7610a5cdf732424bdeb4ee8ce43b048b7713f4dc",
+      "bytes": 893
+    },
+    {
+      "file": "Protocol/locked_protocol.json",
+      "sha256": "a1f2b88f1993691657a1b2faf58bc1b8050a71e04456db09c931370a0b48ae9e",
+      "bytes": 1201
+    },
+    {
+      "file": "Protocol/Zernike数值稳健对照协议.json",
+      "sha256": "e9857632db23d75699b4a7a3416682519536f3942690895419c3c1e34a3e69b8",
+      "bytes": 729
+    },
+    {
+      "file": "README.md",
+      "sha256": "dc273526e9b89e822469953721fcdecb9a102b16f990b2368e7879a1bd0c298d",
+      "bytes": 1139
+    },
+    {
+      "file": "Results/shape_context_results.npz",
+      "sha256": "ec4e55816566bbf99ffb275060e42974ef60e3e395c4c116d52cb786223bdb53",
+      "bytes": 1794060
+    },
+    {
+      "file": "Results/shape_context_summary.json",
+      "sha256": "dd87caba27f95f1690633dfe33102bee8065d6b9d3c2179a1a7a5d1440c9932d",
+      "bytes": 395
+    },
+    {
+      "file": "Results/ShapeContext全库检索计时.csv",
+      "sha256": "6309adf0f8d0d488edd1df710327865437e705592913521c65fcbcf280d25fc1",
+      "bytes": 26045
+    },
+    {
+      "file": "Results/ShapeContext逐对象预测.csv",
+      "sha256": "c5f7ff8a44db0a8f165b27637745853a86435ffba49dfea8fc262e225318908f",
+      "bytes": 31132
+    },
+    {
+      "file": "Results/zernike_guard_results.npz",
+      "sha256": "3dba414b6b91138651943457297ae536611eca4511710761f37010203dd7ed54",
+      "bytes": 250669
+    },
+    {
+      "file": "Results/zernike_guard_summary.json",
+      "sha256": "0cd11d0d3b7a3c6b7f7c506e59a9e2ba44821e9b5e97ec5050831d312f96bb62",
+      "bytes": 269
+    },
+    {
+      "file": "Results/zernike_results.npz",
+      "sha256": "557377bb6b7fe0284d580bec2adf55ed6f3c699c36a9d4333385738240ee3e8e",
+      "bytes": 266948
+    },
+    {
+      "file": "Results/zernike_summary.json",
+      "sha256": "13697640d7e4c339ef5449697ff2b5bbcfcd4d1a577ae8b8bdf12d0444ed2575",
+      "bytes": 436
+    },
+    {
+      "file": "Results/Zernike数值稳健对照交叉验证.csv",
+      "sha256": "1d640f54de5c32016312e0d42ed693d36d3d20a941e8517ac633ff929d3a1837",
+      "bytes": 245
+    },
+    {
+      "file": "Results/Zernike数值稳健对照逐对象预测.csv",
+      "sha256": "02284a4b25b2bd7362ccbb287501f9c9e86460ff4c986fc01c19259819714804",
+      "bytes": 14676
+    },
+    {
+      "file": "Results/Zernike计时原始记录.csv",
+      "sha256": "3895073b4331cb89c4d45af0a9895c1a8aeb123a6aedf50b0a7de1c3f23937a5",
+      "bytes": 40749
+    },
+    {
+      "file": "Results/Zernike训练内交叉验证.csv",
+      "sha256": "ac5dcf2a073c5eb1ed3678a2e1d76a84ae376763cdef2797ab3daccc6a6c175e",
+      "bytes": 245
+    },
+    {
+      "file": "Results/Zernike逐对象预测.csv",
+      "sha256": "b66263550b93d9097dc402533423b097cdbe6f14a232e14ffee39d4b4900fe4e",
+      "bytes": 14682
+    },
+    {
+      "file": "Results/对象与划分清单.csv",
+      "sha256": "474849b19f4296a3adaae4518fe555ede96c4cff52227a96b28b0d87d85060f3",
+      "bytes": 218689
+    },
+    {
+      "file": "Results/逐类召回率.csv",
+      "sha256": "5253225342c05f2289ecdbfbe030a7e1e031071bd7c4b3670f2509f26780ed9c",
+      "bytes": 6038
+    },
+    {
+      "file": "Source/requirements-phase3.txt",
+      "sha256": "e961970c5eaecfa85e722ced179effd5f95f856e7b73d584f0c96565023935dc",
+      "bytes": 185
+    },
+    {
+      "file": "Source/run_baselines.py",
+      "sha256": "3709e6e1f9eeba6918a2846dae2ac68164f5491926d089409d6cd2531d92b15c",
+      "bytes": 13755
+    },
+    {
+      "file": "Source/Third_Party_Licenses/Mahotas-COPYING",
+      "sha256": "2602bf1146302602da41e03722b90b02f84eeedb8fcec6868358b852f5b0f450",
+      "bytes": 2572
+    },
+    {
+      "file": "Source/Third_Party_Licenses/OpenCV-LICENSE-3RD-PARTY.txt",
+      "sha256": "55bf7d4a1de21d130a39ca38824eb61ba061edbf8449838634246bde30fde403",
+      "bytes": 181410
+    },
+    {
+      "file": "Source/Third_Party_Licenses/OpenCV-LICENSE.txt",
+      "sha256": "edef0fac1eb08d29d34563f724742e078da2513e196133a12c6ad9ff01e26107",
+      "bytes": 1090
+    },
+    {
+      "file": "Source/zernike_guard_sensitivity.py",
+      "sha256": "a64e25e51268fbe1fbaf7be67cd75f827b8f306cba944c8c09e25e177330658a",
+      "bytes": 3319
+    }
+  ]
+}

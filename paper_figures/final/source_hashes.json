@@ -1,0 +1,7 @@
+{
+  "outputs/evidence_chain_strict/primary_tests.csv": "60b0109aa3ea0fef4d87f657f08309f8e0d421ac731481087aa8efb3f873e96c",
+  "outputs/modern_baselines_stability/high_k_features.csv": "4c9f20c2971c28a7f8556bad1d29134570e2315c86097617cc06f19d58c80140",
+  "outputs/shared_threshold_study/feature_speedups.csv": "5a5626a5e5b4afbe659364e435dd38a8d32fd64f7a014faff3fa6615f1726673",
+  "outputs/shared_threshold_study/end_to_end_speedups.csv": "83e8b2114302c24e90d27a481d5b5515c053958281d539c4c6966fc8d37191ab",
+  "outputs/shared_threshold_study/synthetic_scaling.csv": "82f79737897641ec4393d792fe91003a5aee6dbccd7c43a730bccde095a79ebb"
+}

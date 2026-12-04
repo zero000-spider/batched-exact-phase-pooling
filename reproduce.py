@@ -68,7 +68,22 @@ def main():
         manifest=json.loads((ROOT/'RELEASE_SHA256.json').read_text(encoding='utf-8'))
         for name,value in manifest.items():assert sha(ROOT/name)==value,name
         protocol=json.loads((ROOT/'outputs/shared_threshold_study/formal_cost_protocol.json').read_text(encoding='utf-8'))
-        for name,value in protocol['source_sha256'].items():assert sha(WORK/name)==value,name
+        import ast
+        revisions=json.loads((ROOT/'SOURCE_METADATA_REVISIONS.json').read_text(encoding='utf-8'))
+        for name,value in protocol['source_sha256'].items():
+            if name in revisions:
+                revision=revisions[name]
+                assert value==revision['recorded_sha256'],name
+                assert sha(WORK/name)==revision['current_sha256'],name
+                tree=ast.parse((WORK/name).read_text(encoding='utf-8'))
+                fields=0
+                for node in ast.walk(tree):
+                    if isinstance(node,ast.keyword) and node.arg=='interpretation' and isinstance(node.value,ast.Constant):
+                        node.value=ast.Constant(value='<timing interpretation>');fields+=1
+                assert fields==1,name
+                fingerprint=hashlib.sha256(ast.dump(tree,include_attributes=False).encode()).hexdigest()
+                assert fingerprint==revision['normalized_calculation_ast_sha256'],name
+            else:assert sha(WORK/name)==value,name
         write(RESULTS/'source_verification.json',dict(files=len(manifest),all_hashes_match=True,formal_sources_match_release_manifest=True))
         print('SOURCE_AND_EVIDENCE_VERIFIED',flush=True);return
     env=runtime();write(RESULTS/'environment.json',env)

@@ -62,12 +62,12 @@
     "blas_threads": 1,
     "exclude": "compilation, input reads, one-time parameter preparation; those preparation costs reported separately",
     "stage": "after all numerical/replay workers finish",
-    "interpretation": "Local measured implementation performance, no hardware-independent acceleration guarantee"
+    "interpretation": "Timings describe the measured computer under the recorded thread settings."
   },
   "source_sha256": {
     "batched_pooling.py": "f6a1dc8c051af37cb02046dbb5d15d91b926b7e202786be7def8f6039e7f3279",
     "audit_batched_pooling.py": "e02f0c25dda8e71896f3db388d374d4ac5f61386caff4351ece52083ae9a6c88",
-    "batched_study.py": "6037afbf2799cbfbf0edc17605ef38ddcc37688ad9482ef8986470ee36fa5bb7"
+    "batched_study.py": "c6a74fc246c79c6e14f9dccb9890f819a3b47c7f42d859996d80f3f6679ba47c"
   },
   "source_sha256_before_path_migration": {
     "batched_pooling.py": "ef8507af44e19b7aa62212975f7a14e34628c4ce225a3d6148513ea2c26a66ec",

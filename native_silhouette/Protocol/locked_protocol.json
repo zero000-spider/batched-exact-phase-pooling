@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "code_sha256": "ab27a1f7f790547955ded4797799609747047727805076d0b55d03704808357a",
+  "archive_sha256": "331b197caf51b0a3cfd76852aeec46b1fb839fa9374b2a7302754cb92fe0680c",
+  "points": 100,
+  "mask_size": 128,
+  "radius": 60,
+  "max_boundary_radius": 58,
+  "degree": 8,
+  "sc": {
+    "angular_bins": 12,
+    "radial_bins": 4,
+    "inner_radius": 0.2,
+    "outer_radius": 2.0,
+    "iterations": 3,
+    "rotation_invariant": true,
+    "classifier": "1NN",
+    "bending_energy_weight": 0.3,
+    "image_weight": 0,
+    "pair_direction": "test-to-train",
+    "tie": "first training index",
+    "seed": 23
+  },
+  "alpha_grid": [
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "fold_seed": 20261116,
+  "folds": 3,
+  "hole_rule": "filled largest external polygon; discard interior holes",
+  "disk_rule": "start max boundary radius 58; shrink by 0.9 until every foreground pixel is within radius 60 of raster centroid; no labels used",
+  "timings": "all 700 test queries once; separate train-only repeated timing probe",
+  "limitation": "native 2D input; independent supplemental table only; not original Holm family",
+  "no_test_tuning": true
+}

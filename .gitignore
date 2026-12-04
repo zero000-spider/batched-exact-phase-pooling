@@ -11,3 +11,5 @@ work/jena/
 work/eippv_extension/project/rocket_pilot_data/
 work/eippv_extension/project/contour_submission/experiments/
 *.download
+
+.shape-venv/

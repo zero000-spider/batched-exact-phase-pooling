@@ -1,0 +1,9 @@
+{
+  "batched_study.py": {
+    "recorded_sha256": "6037afbf2799cbfbf0edc17605ef38ddcc37688ad9482ef8986470ee36fa5bb7",
+    "current_sha256": "c6a74fc246c79c6e14f9dccb9890f819a3b47c7f42d859996d80f3f6679ba47c",
+    "normalized_calculation_ast_sha256": "e48fe45543236567ee78d041ad810c1330a4e53391f245a5faff2d67a497b4ba",
+    "metadata_field": "timing.interpretation",
+    "description": "Positive wording of the measured-computer timing scope."
+  }
+}

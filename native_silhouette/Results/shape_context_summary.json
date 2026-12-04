@@ -1,0 +1,12 @@
+{
+  "method": "ShapeContext",
+  "accuracy": 0.7214285714285714,
+  "macro_f1": 0.6977247759082379,
+  "correct": 505,
+  "total": 700,
+  "pair_count": 490000,
+  "query_median_seconds": 49.35154784999759,
+  "query_p95_seconds": 49.901205535001644,
+  "concurrent_processes": "6 initially; resumed with 12; completion timing is descriptive under contention",
+  "max_worker_rss": 129818624
+}

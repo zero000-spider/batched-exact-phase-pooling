@@ -13,35 +13,11 @@ convenience copy is in `LICENSES/GPL-3.0.txt`.
 
 ## Compatibility adapter
 
-`work/modern_baselines/multirocket_ridge_compat.py` is derived from the pinned
-MultiRocket `multirocket/multirocket.py`. It removes the unused
-`from multirocket.logistic_regression import LogisticRegression` import and the
-obsolete `normalize=False` argument. The import belongs to the torch-based
-logistic-regression option, which is not used by this study's ridge classifiers.
-The keyword was removed from the current scikit-learn API; the study retains an
-explicit `StandardScaler` before the ridge classifier. The adaptation addresses
-dependency/API compatibility and leaves the feature-generating functions intact.
-The adapter header records the changes and modification date. The original file
-is also included for comparison. SelF-Rocket and MiniRocket source files retain
-the pinned upstream contents.
+`work/modern_baselines/multirocket_ridge_compat.py` adapts the pinned MultiRocket source for the ridge-classifier environment. It removes the unused logistic-regression import and the obsolete `normalize=False` argument. The feature-generating functions are unchanged, and an explicit `StandardScaler` precedes the ridge classifier. The original source and the adapter's dated change notice are included.
 
-`reproduce.py adapter` verifies the permitted source edits, compares fitted
-parameters and transformed features with the pinned upstream implementation, and
-compares ridge predictions using an explicitly documented compatibility shim for
-the removed keyword. The report is `verification/adapter_equivalence.json`.
-The separate 9,408-feature EI/MultiRocket comparison matches feature budgets,
-training folds and the ridge grid; it evaluates the two feature frameworks.
+`reproduce.py adapter` compares fitted parameters, features and ridge predictions with the pinned implementation. The report is `verification/adapter_equivalence.json`.
 
-These upstream GPL terms must be preserved when distributing the combined code.
-The combined candidate includes a root GPL version 3 license. This does
-not grant rights over the provider datasets. Python dependencies are installed
-separately and retain their respective package licenses.
-
-Copyright and attribution for each author's original contributions are retained.
-No additional restriction on GPL-permitted uses is imposed by this notice.
-Upstream sample-data descriptions and benchmark README documents are omitted from
-this focused source release; upstream project links, authorship notices, licenses
-and citations are retained here.
+The combined code is distributed under GPLv3. Copyright, attribution and upstream license texts are retained in their source directories. Dataset rights remain with their providers. Separately installed Python dependencies retain their respective licenses.
 
 ## Upstream publications
 
