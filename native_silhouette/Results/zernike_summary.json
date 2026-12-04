@@ -1,0 +1,20 @@
+{
+  "method": "Zernike",
+  "accuracy": 0.6485714285714286,
+  "macro_f1": 0.5965796881905351,
+  "correct": 454,
+  "total": 700,
+  "feature_dim": 25,
+  "selected_alpha": 0.1,
+  "cv_correct": [
+    432.0,
+    432.0,
+    419.0,
+    384.0,
+    277.0
+  ],
+  "feature_total_seconds": 6.880975699998089,
+  "timing_median_seconds": 0.005830050002259668,
+  "timing_p95_seconds": 0.010718299994550762,
+  "rss_bytes": 156852224
+}

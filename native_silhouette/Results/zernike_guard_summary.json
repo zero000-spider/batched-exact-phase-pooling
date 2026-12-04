@@ -1,0 +1,16 @@
+{
+  "method": "ZernikeGuard",
+  "accuracy": 0.6585714285714286,
+  "macro_f1": 0.611358356541897,
+  "correct": 461,
+  "total": 700,
+  "feature_dim": 23,
+  "selected_alpha": 0.1,
+  "cv_correct": [
+    434.0,
+    434.0,
+    428.0,
+    395.0,
+    279.0
+  ]
+}
