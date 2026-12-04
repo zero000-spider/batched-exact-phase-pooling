@@ -1,0 +1,25 @@
+{
+  "core_release_commit": "1f8512c14a92a392b8f9e39fbf5c62f2816e363d",
+  "run_baselines_original_sha256": "0369ff42e89d7e2837c84a35d308f038a4c05ee67710f20d02241a49322af6f8",
+  "portable_sha256": "3709e6e1f9eeba6918a2846dae2ac68164f5491926d089409d6cd2531d92b15c",
+  "algorithm_ast_unchanged": false,
+  "changes": [
+    "OUT",
+    "BASE",
+    "ARCHIVE",
+    "INPUT",
+    "SOURCE"
+  ],
+  "guard_original_sha256": "ccb9263d37a72ea7938c0de067db7df1804a578f943941a54f849f8c31d289f1",
+  "guard_portable_sha256": "a64e25e51268fbe1fbaf7be67cd75f827b8f306cba944c8c09e25e177330658a",
+  "guard_algorithm_ast_unchanged": true,
+  "verification": "Source/path adaptation actually executed in December 2 audit. Zernike main/guard arrays and selection exactly reproduced. SC 700 argmins and 24 independently recomputed pair distances match; full 490000-pair rerun not claimed. Only subsequent SC output metadata corrected; mathematical operations unchanged.",
+  "previous_path_only_source_sha256": "180c535bec37b7d2ea32f67177cff44ec8aca71e677a2ad256c2978ba3015fd3",
+  "execution_and_numeric_operations_unchanged": true,
+  "metadata_correction": {
+    "field": "shape_context_summary.concurrent_processes",
+    "before": "hard-coded historical 6-then-12 description",
+    "after": 12,
+    "reason": "New source always starts ProcessPoolExecutor(max_workers=12); preserved frozen historical summary is not altered."
+  }
+}
